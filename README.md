@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This repository has moved to [karch-org/Carolyne](https://github.com/karch-org/Carolyne).**
+> All branches and history were copied there.
+> This copy is archived and no longer updated.
+
 # Carolyne
 
 An **ISA-agnostic out-of-order CPU generator**, written in Python on top of the
